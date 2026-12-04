@@ -10,7 +10,7 @@
 
 // // variabel superglobal => array associative
 
-// $_GET['nama'] = "irfan";
+// $_GET['nama'] = "Alvinoo";
 
 // var_dump($x);
 // var_dump($_GET);
@@ -53,7 +53,7 @@ $mahasiswa = [
             <?php foreach($mahasiswa as $mhs) : ?>
             <tr>
                 <td><?php echo $mhs['id']; ?></td>
-                <td><a href="mahasiswa.php?nama=<?php echo $mhs['nama']; ?> &nim<?php echo $mhs['nim']; ?> &nilai=<?php echo $mhs['nilai']; ?>"> <?php echo $mhs['nama']; ?></a></td>
+                <td><a href="mahasiswa.php?nama=<?php echo $mhs['nama']; ?> &nim=<?php echo $mhs['nim']; ?> &nilai=<?php echo $mhs['nilai']; ?>"> <?php echo $mhs['nama']; ?></a></td>
             </tr>
             <?php endforeach; ?>
         </tbody>
