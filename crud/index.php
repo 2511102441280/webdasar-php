@@ -22,14 +22,14 @@
 $mahasiswa = [
     [
         'id' => 1,
-        'nama' => 'Irfan',
-        'nim' => '25111',
+        'nama' => 'Alvino',
+        'nim' => '2511102441280',
         'nilai' => 90,
     ],
     [
         'id' => 2,
-        'nama' => 'Irfun',
-        'nim' => '26111',
+        'nama' => 'Revino',
+        'nim' => '2611102441281',
         'nilai' => 80,
     ]
 ] ?>
